@@ -1,6 +1,7 @@
 {
 	"name": "ag-grid-svelte5-extended",
 	"version": "0.0.13",
+	"license": "MIT",
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build && npm run package",
